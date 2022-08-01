@@ -1,7 +1,18 @@
 # Gestione assistenze
 
 ## La *board*
-La gestione delle assistenze ruota attorno all'utilizzo della *board* [Help Desk](https://github.com/CodicePlastico/help-desk/projects/1).
+La gestione delle assistenze ruota attorno all'utilizzo della *board* [Help Desk](https://github.com/CodicePlastico/help-desk/projects/1). La *board* in questione gestisce quattro possibili stati per le *card* corrispondenti alle richieste di assistenza:
+- **Backlog**: corrisponde allo stato delle richieste aperte ma non ancora prese in carico
+- **In corso**: corrisponde allo stato delle richieste prese in carico, su cui l'assegnatario (o gli assegnatari) sta lavorando
+- **Test**: corrisponde allo stato delle richieste che l'assegnatario ha completato e per le quali il team è in attesa di un feedback dal cliente circa la bontà della soluzione offerta
+- **Approvato**: corrisponde allo stato delle richieste per le quali è pervenuta conferma dal cliente circa la completa chiusura delle attività richieste
+
+Generalmente chi apre la segnalazione la chiude nel momento in cui verifica che quanto richiesto è stato fatto; in caso di dimenticanza sarà cura del team procedere alla chiusura delle _card_ per cui è presente esplicita conferma dal cliente.
+Le *card* chiuse possono essere archiviate, in modo da "liberare spazio" nella *board*.
+
+## Priorità
+Al momento in cui si scrive non è presente alcuno [SLA](https://it.wikipedia.org/wiki/Service_level_agreement) relativo alla presa in carico delle richieste di assistenza. Il team può altresì prenderle in carico nell'ordine che preferisce, anche se generalmente si preferisce seguire quello di apertura.
+
 
 ## Gestione richieste pervenute via email
 Nel caso di email del cliente che richiedano interventi assimilabili ad assistenze si procede creando una *card* nella board di riferimento e trascrivendo in essa il contenuto dell'email.
