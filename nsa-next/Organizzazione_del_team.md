@@ -26,28 +26,30 @@ Quando il ruolo ***Accountable*** per una certa attività è anche ***Responsibi
 
 ### Attività, ruoli e responsabilità
 
+
 | Attività                                                                                                               | PM esterno | PM interno | Technical leader | Analista funzionale | Sviluppatore | Consulente cloud/Azure |
-|------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------|---------------------|--------------|------------------------|
-| Raccolta e discussione priorità                                                                                        |            |            |                  |                     |              |                        |
-| SAL col cliente                                                                                                        |            |            |                  |                     |              |                        |
-| Raccolta stime di massima per pianificazione attività di lungo periodo                                                 |            |            |                  |                     |              |                        |
-| Pianificazione attività di maintenance                                                                                 |            |            |                  |                     |              |                        |
-| Pianificazione attività progettuali                                                                                    |            |            |                  |                     |              |                        |
-| Analisi funzionali per attività di maintenance                                                                         |            |            |                  |                     |              |                        |
-| Analisi funzionali per attività progettuali                                                                            |            |            |                  |                     |              |                        |
-| Attività di consulenza per coordinamento funzionale con altri fornitori                                                |            |            |                  |                     |              |                        |
-| Attività di supporto al cliente nell'analisi dei flussi operativi                                                      |            |            |                  |                     |              |                        |
-| Risoluzione di controversie in fase di *code review*                                                                   |            |            |                  |                     |              |                        |
-| Organizzazione momenti di formazione e crescita tecnica del team                                                       |            |            |                  |                     |              |                        |
-| Coordinamento di valutazione e scelta di nuove librerie/stack tecnologici/strumenti tecnici/metodologie in uso al team |            |            |                  |                     |              |                        |
-| Pianificazione di dettaglio delle attività del team                                                                    |            |            |                  |                     |              |                        |
-| Check e monitoraggio avanzamento attività                                                                              |            |            |                  |                     |              |                        |
-| Raccolta e facilitazione stime di dettaglio per le attività da pianificare                                             |            |            |                  |                     |              |                        |
-| Gestione "umore" del team e dei singoli componenti. Risoluzione di eventuali problemi relazionali interni al team      |            |            |                  |                     |              |                        |
-| Redazione piani ferie                                                                                                  |            |            |                  |                     |              |                        |
-| Promozione e facilitazione "momenti di team" (standup meeting, sprint review, retrospettive di team, ...)              |            |            |                  |                     |              |                        |
-| Sviluppo, configurazione e rilascio delle soluzioni software implementate                                              |            |            |                  |                     |              |                        |
-| Consulenza cloud/Azure presso il cliente e sua integrazione tecnica e funzionale con le normali attività del team      |            |            |                  |                     |              |                        |
+|------------------------------------------------------------------------------------------------------------------------|:----------:|:----------:|:----------------:|:-------------------:|:------------:|:----------------------:|
+| Raccolta e discussione priorità                                                                                        |      A     |            |                  |          C          |              |                        |
+| SAL col cliente                                                                                                        |      A     |      C     |                  |                     |              |                        |
+| Raccolta stime di massima per pianificazione attività di lungo periodo                                                 |      A     |      C     |                  |                     |              |                        |
+| Pianificazione attività di maintenance                                                                                 |      A     |      R     |                  |          C          |       C      |                        |
+| Pianificazione attività progettuali                                                                                    |      A     |      R     |                  |          C          |       C      |                        |
+| Analisi funzionali per attività di maintenance                                                                         |            |            |                  |          A          |              |                        |
+| Analisi funzionali per attività progettuali                                                                            |            |            |                  |          A          |              |                        |
+| Attività di consulenza per coordinamento funzionale con altri fornitori                                                |            |            |                  |          A          |              |                        |
+| Attività di supporto al cliente nell'analisi dei flussi operativi                                                      |            |            |                  |          A          |              |                        |
+| Risoluzione di controversie in fase di *code review*                                                                   |            |            |         A        |                     |       C      |                        |
+| Organizzazione momenti di formazione e crescita tecnica del team                                                       |            |      C     |         A        |                     |       C      |                        |
+| Coordinamento di valutazione e scelta di nuove librerie/stack tecnologici/strumenti tecnici/metodologie in uso al team |            |      C     |         A        |                     |       C      |                        |
+| Pianificazione di dettaglio delle attività del team                                                                    |            |      A     |         C        |                     |       C      |                        |
+| Check e monitoraggio avanzamento attività                                                                              |      I     |      A     |                  |                     |       C      |                        |
+| Raccolta e facilitazione stime di dettaglio per le attività da pianificare                                             |            |      A     |         C        |          C          |       C      |            C           |
+| Gestione "umore" del team e dei singoli componenti. Risoluzione di eventuali problemi relazionali interni al team      |            |      A     |                  |                     |       C      |                        |
+| Redazione piani ferie                                                                                                  |            |      A     |                  |                     |       C      |                        |
+| Promozione e facilitazione "momenti di team" (standup meeting, sprint review, retrospettive di team, ...)              |            |      A     |         C        |          C          |       C      |            C           |
+| Sviluppo, configurazione e rilascio delle soluzioni software implementate                                              |      I     |      A     |                  |                     |       R      |                        |
+| Consulenza cloud/Azure presso il cliente e sua integrazione tecnica e funzionale con le normali attività del team      |      I     |            |         C        |                     |              |            A           |
+
 
 ## Figure e persone
 Nell'organizzazione individuata al momento le figure sopra descritte sono ricoperte dalle seguenti persone:
