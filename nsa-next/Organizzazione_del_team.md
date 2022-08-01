@@ -24,6 +24,8 @@ In relazione a ciascuna attività in carico al team, infatti ogni *ruolo* può a
 
 Quando il ruolo ***Accountable*** per una certa attività è anche ***Responsibile*** della sua esecuzione, il che è pienamente accettabile dal punto di vista dello strumento di modellazione delle responsabilità utilizzato, a tale ruolo verrà esplicitamente assegnata la sola responsabilità **A** e l'attività non avrà esplicita indicazione di ruoli con responsabilità **R**.
 
+### Attività, ruoli e responsabilità
+
 | **Attività**                                                                                                           | PM esterno | PM interno | Technical leader | Analista funzionale | Sviluppatore | Consulente cloud/Azure |
 |------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------|---------------------|--------------|------------------------|
 | Raccolta e discussione priorità                                                                                        |            |            |                  |                     |              |                        |
