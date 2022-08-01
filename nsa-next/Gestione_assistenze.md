@@ -20,3 +20,9 @@ Nel caso di email del cliente che richiedano interventi assimilabili ad assisten
 **Se la richiesta proviene da persone abilitate ad accedere alla *board*** si segnala l'apertura della *card* e si fa presente che le successive comunicazioni relative alla richiesta avverrano tramite il canale standard.
 
 **Se la richiesta proviene da persone NON abilitate ad accedere alla *board*** si segnala che è stata aperta una richiesta di assistenza ma si prosegue la comunicazione via email, avendo cura di riportare ciascun messaggio scambiato col cliente nella *card* stessa, sotto forma di commento.
+
+## A chi tocca oggi?
+La gestione delle assistenze avviene sulla base di [turni settimanali](https://docs.google.com/spreadsheets/d/1BQAJI2D7ziocoLETBLPkwGZsYvHZK0Zyfkcd4mLXu0o/edit#gid=0): ogni settimana vengono indicati due "referenti" per le assistenze e ad essi è assegnata la responsabilità di monitorare la *board* e procedere agli interventi che si rendono necessari. Gli altri membri del team sono a disposizione per consulenza e supporto in merito a quanto richiesto dal cliente.
+
+## Statistiche
+Al fine di tracciare, in qualche modo, il ricorrere periodico di richieste di assistenza simili, ed eventualmente di studiare una soluzione definitiva al problema cui esse fanno riferimento, è disponibile [uno spreadsheet](https://docs.google.com/spreadsheets/d/1BQAJI2D7ziocoLETBLPkwGZsYvHZK0Zyfkcd4mLXu0o/edit#gid=969195764) deputato a contenere note e riferimenti che chi gestisce le assistenze ritiene opportuno redigere.
