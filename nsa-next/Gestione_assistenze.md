@@ -3,7 +3,7 @@
 ## La *board*
 La gestione delle assistenze ruota attorno all'utilizzo della *board* [Help Desk](https://github.com/CodicePlastico/help-desk/projects/1). La *board* in questione gestisce quattro possibili stati per le *card* corrispondenti alle richieste di assistenza:
 - **Backlog**: corrisponde allo stato delle richieste aperte ma non ancora prese in carico
-- **In corso**: corrisponde allo stato delle richieste prese in carico, su cui l'assegnatario (o gli assegnatari) sta lavorando
+- **In corso**: corrisponde allo stato delle richieste prese in carico, su cui l'assegnatario (o gli assegnatari) sta lavorando. L'assegnatario utilizza la *label* `Waiting-nsa` per evidenziare richieste di assistenza **In corso** per le quali sono state richieste integrazioni o chiarimenti al cliente
 - **Test**: corrisponde allo stato delle richieste che l'assegnatario ha completato e per le quali il team è in attesa di un feedback dal cliente circa la bontà della soluzione offerta
 - **Approvato**: corrisponde allo stato delle richieste per le quali è pervenuta conferma dal cliente circa la completa chiusura delle attività richieste
 
@@ -12,7 +12,7 @@ Le *card* chiuse possono essere archiviate, in modo da "liberare spazio" nella *
 
 ## Priorità
 Al momento in cui si scrive non è presente alcuno [SLA](https://it.wikipedia.org/wiki/Service_level_agreement) relativo alla presa in carico delle richieste di assistenza. Il team può altresì prenderle in carico nell'ordine che preferisce, anche se generalmente si preferisce seguire quello di apertura.
-
+Fanno eccezione le richieste esplicitamente marcate come prioritarie mediante l'utilizzo della *label* `PRIORITY`: richieste con priorità vanno sempre prese in carico prima di eventuali altre richieste senza priorità.
 
 ## Gestione richieste pervenute via email
 Nel caso di email del cliente che richiedano interventi assimilabili ad assistenze si procede creando una *card* nella board di riferimento e trascrivendo in essa il contenuto dell'email.
