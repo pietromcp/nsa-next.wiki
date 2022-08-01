@@ -26,7 +26,7 @@ Quando il ruolo ***Accountable*** per una certa attività è anche ***Responsibi
 
 ### Attività, ruoli e responsabilità
 
-| **Attività**                                                                                                           | PM esterno | PM interno | Technical leader | Analista funzionale | Sviluppatore | Consulente cloud/Azure |
+| Attività                                                                                                               | PM esterno | PM interno | Technical leader | Analista funzionale | Sviluppatore | Consulente cloud/Azure |
 |------------------------------------------------------------------------------------------------------------------------|------------|------------|------------------|---------------------|--------------|------------------------|
 | Raccolta e discussione priorità                                                                                        |            |            |                  |                     |              |                        |
 | SAL col cliente                                                                                                        |            |            |                  |                     |              |                        |
@@ -46,8 +46,8 @@ Quando il ruolo ***Accountable*** per una certa attività è anche ***Responsibi
 | Gestione "umore" del team e dei singoli componenti. Risoluzione di eventuali problemi relazionali interni al team      |            |            |                  |                     |              |                        |
 | Redazione piani ferie                                                                                                  |            |            |                  |                     |              |                        |
 | Promozione e facilitazione "momenti di team" (standup meeting, sprint review, retrospettive di team, ...)              |            |            |                  |                     |              |                        |
-| Consulenza cloud/Azure presso il cliente e sua integrazione tecnica e funzionale con le normali attività del team      |            |            |                  |                     |              |                        |                    |                        |
-
+| Sviluppo, configurazione e rilascio delle soluzioni software implementate                                              |            |            |                  |                     |              |                        |
+| Consulenza cloud/Azure presso il cliente e sua integrazione tecnica e funzionale con le normali attività del team      |            |            |                  |                     |              |                        |
 
 ## Figure e persone
 Nell'organizzazione individuata al momento le figure sopra descritte sono ricoperte dalle seguenti persone:
