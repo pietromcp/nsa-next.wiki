@@ -55,6 +55,6 @@ Nell'organizzazione individuata al momento le figure sopra descritte sono ricope
 - **PM esterno**: Maddalena, Alessando Melchiori
 - **PM interno**: Maddalena, Pietro
 - **Technical leader**: Pietro
-- **Analista funzionale**: Maddalena, Alessandro Maffi, Pietro, Andrea, Mariachiara; per ovvi motivi di conoscenza e momoria storica, in caso di controversie l'ultima parola spetta a Maddalena
+- **Analista funzionale**: Maddalena, Alessandro Maffi, Pietro, Andrea, Mariachiara; per ovvi motivi di conoscenza e memoria storica, in caso di controversie l'ultima parola spetta a Maddalena
 - **Sviluppatore**: tutti i membri del team (anche quelli già citati), ad eccezione (al momento) dei membri del team UX
 - **Consulente cloud/Azure**: Alessandro Melchiori
