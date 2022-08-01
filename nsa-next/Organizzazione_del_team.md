@@ -4,7 +4,7 @@ Rendere esplicite le responsabilità organizzative e le relative associazioni co
 - comunicare in modo chiaro ed ufficiale ruoli e responsabilità, migliorando la consapevolezza del team in proposito ed eliminando situazioni di ambiguità dovute ad insufficiente comunicazione
 - rendere più agevole il futuro *on-boarding* nel team di nuovi elementi, che potranno fare riferimento a questo documento per essere rapidamente informati sull'organizzazione interna del team
 
-## Figure
+## Ruoli
 Vengono individuati i seguenti *ruoli organizzativi*:
 - **PM esterno**: si occupa di tutte le attività che comportano un'interazione, sincrona o asincrona, con il cliente
 - **PM interno**: si occupa di tutte le attività che riguardano la gestione, organizzativa e non, del team e delle persone che lo compongono
