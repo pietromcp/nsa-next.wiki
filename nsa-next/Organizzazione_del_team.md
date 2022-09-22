@@ -10,10 +10,10 @@ Vengono individuati i seguenti *ruoli organizzativi*:
 - **PM interno**: si occupa di tutte le attività che riguardano la gestione, organizzativa e non, del team e delle persone che lo compongono
 - **Technical leader**: si occupa di coordinare le scelte tecniche ed architetturali del team
 - **Analista funzionale**: si occupa di presidiare le competenze funzionali (di business) e tecnico-funzionali relative all'ecosistema del cliente, garantendone la coerenza nel tempo
-- **Sviluppatore**: si occupa delle attività tecniche richieste per lo sviluppo e la manutenzione dei software ril;asciati al cliente
+- **Sviluppatore**: si occupa delle attività tecniche richieste per lo sviluppo e la manutenzione dei software rilasciati al cliente
 - **Consulente cloud/Azure**: si occupa di dare supporto al cliente in caso di richieste *spot* di consulenza im ambito *cloud*, ed in particolare per quanto riguarda la piattaforma Azure
 
-## Ruoli e responsabilità: matrice RACI
+<!-- ## Ruoli e responsabilità: matrice RACI
 ### Definizioni
 Al fine di individuare le responsabilità in capo ai ruoli sopra descritti in relazione alle attività ad essi associate si utilizza una *responsibility assignment matrix* nota come *[RACI matrix](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix)* e basata su quattro reponsabilità, le cui iniziali danno il nome allo strumento.
 In relazione a ciascuna attività in carico al team, infatti ogni *ruolo* può avere una delle seguenti *responsabilità*:
@@ -49,12 +49,12 @@ Quando il ruolo ***Accountable*** per una certa attività è anche ***Responsibi
 | Promozione e facilitazione "momenti di team" (standup meeting, sprint review, retrospettive di team, ...)              |            |      A     |         C        |          C          |       C      |            C           |
 | Sviluppo, configurazione e rilascio delle soluzioni software implementate                                              |            |      A     |                  |                     |       R      |                        |
 | Consulenza cloud/Azure presso il cliente e sua integrazione tecnica e funzionale con le normali attività del team      |      I     |            |         C        |                     |              |            A           |
-
-## Figure e persone
-Nell'organizzazione individuata al momento le figure sopra descritte sono ricoperte dalle seguenti persone:
+ -->
+## Ruoli e persone
+Nell'organizzazione individuata al momento i ruoli sopra descritte sono ricoperti dalle seguenti persone:
 - **PM esterno**: Maddalena, Alessando Melchiori
 - **PM interno**: Maddalena, Pietro
 - **Technical leader**: Pietro
-- **Analista funzionale**: Maddalena, Alessandro Maffi, Pietro, Andrea, Mariachiara; per ovvi motivi di conoscenza e memoria storica, in caso di controversie l'ultima parola spetta a Maddalena
-- **Sviluppatore**: tutti i membri del team (anche quelli già citati), ad eccezione (al momento) dei membri del team UX
+- **Analista funzionale**: Maddalena, Alessandro Maffi, Pietro; per ovvi motivi di conoscenza e memoria storica, in caso di controversie l'ultima parola spetta a Maddalena
+- **Sviluppatore**: tutti i membri del team (anche quelli già citati)
 - **Consulente cloud/Azure**: Alessandro Melchiori
