@@ -4,7 +4,7 @@ Le attività in carico al team sono tracciate sotto forma di *card*/*issue* e vi
 ## Board esposte verso il cliente
 Le board esposte verso il cliente sono, attualmente, due:
 - *board funzionale* per il monitoraggio delle macro-attività richieste al team: [qui](https://github.com/CodicePlastico/backlog-nsa/projects/2)
-- *board* delle richieste di assistenza/help desk: [qui](https://github.com/CodicePlastico/help-desk/projects/1). Si rimanda a [Gestione assistenze](Gestione assistenze) per una trattazione completa del tema
+- *board* delle richieste di assistenza/help desk: [qui](https://github.com/CodicePlastico/help-desk/projects/1). Si rimanda a [Gestione assistenze](#Gestione assistenze) per una trattazione completa del tema
 
 Le *card* della *board funzionale* vengono marcate con una serie di *label* pensate per permettere al cliente attività di monitoraggio e filtro. In particolare, a ciascuna card viene generalmente associata
 - una *label* relativa alla persona di NSA che funge da referente per l'attività in questione (*label* con prefisso ***RefTech:***)
