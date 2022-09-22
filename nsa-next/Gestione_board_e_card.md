@@ -11,7 +11,7 @@ Le *card* della *board funzionale* vengono marcate con una serie di *label* pens
 - una *label* relativa al progetto entro il quale ricade l'attività, così come definito dal cliente (*label* con prefisso ***Proj:***)
 - una *label* relativa alla *business unit* del cliente che ha richiesto l'attività (*label* con prefisso ***BU:***)
 
-Alle attività di manutenzione ordinaria, marcate con label ***Proj: Maintenance***, è altresì associata una *label* che indica lo *sprint* bisettimanale per il quale l'attività viene pianificata (label con *SPRINT `n`*).
+Alle attività di manutenzione ordinaria, marcate con label ***Proj: Maintenance***, è altresì associata una *label* che indica lo *sprint* bisettimanale per il quale l'attività viene pianificata (label *SPRINT `n`*).
 
 È infine possibile utilizzare *label* con prefisso ***APP:*** per associare una o più *card* all'applicazione o alle applicazioni su cui la richiesta comporta di intervenire.
 
