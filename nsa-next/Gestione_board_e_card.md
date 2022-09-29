@@ -25,6 +25,8 @@ La *board* *funzionale* organizza le *card* assegnando a ciascuna uno *stato di 
 - **Test**: le modifiche sono state rilasciate in ambiente di test e sono al vaglio del cliente
 - **Approvato**: le modifiche, approvate dal cliente, sono state rilasciate in ambiente di produzione
 
+La label **Waiting-nsa** è utilizzata per marcare le *card* per le quali il team di CodicePlastico è in attesa di informazioni o verifiche da parte di NSA e che al momento sono dunque ferme, in attesa di tali riscontri.
+
 Le *card* in stato **Approvato** possono essere chiuse (ad opera del team di CodicePlastico) ed archiviate; archiviare le *card* chiuse in sede di *standup meeting* è una buona pratica che permette di allineare il team sulla conclusione delle attività.
 
 ## Board di help desk: definizione colonne
@@ -40,6 +42,8 @@ I passaggi da una colonna all'altra avvengono ad opera del team di CodicePlastic
 Le *card* chiuse e collocate nella colonna **Approvato** possono essere archiviate. Qualora si ritenga necessario fare riferimento alle *card* successivamente alla loro chiusura, ad esempio per presentare nel corso dello *standup meeting* l'intervento fatto, l'archiviazione può avvenire successivamente al passaggio in stato **Approvato**.
 
 È infine possibile utilizzare *label* con prefisso ***APP:*** per associare una o più *card* all'applicazione o alle applicazioni su cui la richiesta comporta di intervenire.
+
+La label **Waiting-nsa** è utilizzata per marcare le *card* per le quali il team di CodicePlastico è in attesa di informazioni o verifiche da parte di NSA e che al momento sono dunque ferme, in attesa di tali riscontri.
 
 ## Board ad utilizzo interno del team
 A ciascuna macro-attività definita nella *board funzionale* di cui sopra si associano generalmente una o più attività tecniche, ciascuna delle quali viene tracciata nel *repository* dell'applicazione sulla quale è necessario intervenire.
