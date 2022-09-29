@@ -25,6 +25,8 @@ La *board* *funzionale* organizza le *card* assegnando a ciascuna uno *stato di 
 - **Test**: le modifiche sono state rilasciate in ambiente di test e sono al vaglio del cliente
 - **Approvato**: le modifiche, approvate dal cliente, sono state rilasciate in ambiente di produzione
 
+Le *card* in stato **Approvato** possono essere chiuse (ad opera del team di CodicePlastico) ed archiviate; archiviare le *card* chiuse in sede di *standup meeting* è una buona pratica che permette di allineare il team sulla conclusione delle attività.
+
 ## Board di help desk: definizione colonne
 La *board* di *help-desk* organizza le *card* assegnando a ciascuna uno *stato di lavorazione*, rappresentato da una colonna della *board*. Le colonne utilizzate sono
 
