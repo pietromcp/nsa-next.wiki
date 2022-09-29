@@ -14,9 +14,19 @@ Le *card* della *board funzionale* vengono marcate con una serie di *label* pens
 Alle attività di manutenzione ordinaria, marcate con label ***Proj: Maintenance***, è altresì associata una *label* che indica lo *sprint* bisettimanale per il quale l'attività viene pianificata (label *SPRINT `n`*).
 
 ## Board funzionale: definizione colonne
+La *board* *funzionale* organizza le *card* assegnando a ciascuna uno *stato di lavorazione*, rappresentato da una colonna della *board*. Le colonne utilizzate sono
+
+- **Backlog**: richieste per le quali è stata data una formulazione generica ma dev'essere ancora attivata la fase di approfondimento funzionale sul requisito
+- **Analisi**: richieste per le quali è in corso un'attività di analisi funzionale che porterà a definire in modo completo e formalizzato il requisito
+- **Da pianificare**: richieste per le quali l'analisi funzionale è completa ma per cui il cliente non ha ancora dato l'ok all'attivazione degli sviluppi
+- **Pianificato**: richieste che possono essere prese in carico perché il cliente ne ha richiesto/approvato l'attivazione
+- **In corso**: le modifiche necessarie a soddisfare il requisito funzionale sono in corso
+- **Completato**: le modifiche sono state completate; si attende avalo del cliente al rilascio in ambiente di test
+- **Test**: le modifiche sono state rilasciate in ambiente di test e sono al vaglio del cliente
+- **Approvato**: le modifiche, approvate dal cliente, sono state rilasciate in ambiente di produzione
 
 ## Board di help desk: definizione colonne
-La *board* di *help-desk* organizza le *card* assegnando a ciascuno uno *stato di lavorazione*, rappresentato da una colonna della *board*. Le colonne utilizzate sono
+La *board* di *help-desk* organizza le *card* assegnando a ciascuna uno *stato di lavorazione*, rappresentato da una colonna della *board*. Le colonne utilizzate sono
 
 - **Backlog**: richieste di assistenza inserire dal cliente e non ancora prese in carico
 - **In corso**: richieste di assistenza prese in carico dal team di CodicePlastico (la persona o le persone che prendono in carico la richiesta compaiono come assegnatari della *card*)
