@@ -13,6 +13,20 @@ Le *card* della *board funzionale* vengono marcate con una serie di *label* pens
 
 Alle attività di manutenzione ordinaria, marcate con label ***Proj: Maintenance***, è altresì associata una *label* che indica lo *sprint* bisettimanale per il quale l'attività viene pianificata (label *SPRINT `n`*).
 
+## Board funzionale: definizione colonne
+
+## Board di help desk: definizione colonne
+La *board* di *help-desk* organizza le *card* assegnando a ciascuno uno *stato di lavorazione*, rappresentato da una colonna della *board*. Le colonne utilizzate sono
+
+- **Backlog**: richieste di assistenza inserire dal cliente e non ancora prese in carico
+- **In corso**: richieste di assistenza prese in carico dal team di CodicePlastico (la persona o le persone che prendono in carico la richiesta compaiono come assegnatari della *card*)
+- **Test**: quanto necessario per la chiusura della richiesta è stato posto in essere; si attende conferma del cliente circa l'efficacia e la bontà della soluzione
+- **Approvato**: il cliente ha confermato la chiusura della segnalazione
+
+I passaggi da una colonna all'altra avvengono ad opera del team di CodicePlastico; il cliente chiude le *card* mediante l'apposita funzionalità di GitHub per segnalare che la richiesta è stata evasa in modo soddisfacente.
+
+Le *card* chiuse e collocate nella colonna **Approvato** possono essere archiviate. Qualora si ritenga necessario fare riferimento alle *card* successivamente alla loro chiusura, ad esempio per presentare nel corso dello *standup meeting* l'intervento fatto, l'archiviazione può avvenire successivamente al passaggio in stato **Approvato**.
+
 È infine possibile utilizzare *label* con prefisso ***APP:*** per associare una o più *card* all'applicazione o alle applicazioni su cui la richiesta comporta di intervenire.
 
 ## Board ad utilizzo interno del team
